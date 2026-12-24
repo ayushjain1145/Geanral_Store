@@ -7,7 +7,8 @@
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
 		
 	    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
+	
+		
 	</head>
 	<body class="m-0">
 		<nav class="sticky top-0 bg-white">
@@ -18,39 +19,38 @@
 				</div>
 				
 				<div class=" content-center ">
-					<input type="text" class="rounded-md border w-full h-9 text-[18px]" placeholder="Search Your Favrit Products Shop Now">
+					<input type="text" class="rounded-md pl-4 outline-0  w-full h-9 text-[18px]" Style="border:1px solid #C5C1C1" placeholder="Search Your Favrit Products Shop Now">
 				</div>
 				
 				<div class=" h-10  text-[20px] grid grid-cols-4 text-center font-mono content-center">
-					<div class="mt-0 "><i class="ri-file-list-3-line"></i><br>Order</div>
-					<div class=""><i class="ri-luggage-cart-line"></i><p>Cart</p></div>
-					<div class=""><i class="ri-luggage-cart-line"></i><p>Profile</p></div>
-					<div class=""><i class="ri-luggage-cart-line"></i><p>About</p></div>
+					<div class="mt-0 hover:scale-105"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Order</p></div>
+					<div class="hover:scale-105"><i class="ri-luggage-cart-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Cart</p></div>
+					<div class="hover:scale-105"><i class="ri-user-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Profile</p></div>
+					<div class="hover:scale-105"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">About</p></div>
 					<!-- Placeorder <i class="ri-luggage-cart-line"></i> Cart <i class="ri-user-fill"></i>Profile  -->
 				</div>
 			</div>
 			
 			
-			<div class="border grid grid-cols-4 bg-white-00 content-center justify-items-center h-10">
-				<button type="button" popovertarget="cat" class="text-center text-[22px]">Category <i class="ri-arrow-right-s-fill"></i></button>
-				<div class="text-center text-[22px]">Exclusive Offers</div>
-				<div class="text-center text-[22px] "><i class="ri-motorbike-line text-orange-300"></i> Free Delivery</div>
-				<div class="text-center text-[22px]"><i class="ri-verified-badge-line"></i> Barnded Products</div>
+			<div class="grid grid-cols-4 bg-white-00 content-center justify-items-center h-10" style="border-bottom:1px solid grey">
+				<button type="button" popovertarget="cat" class="text-center rounded-[5px] cursor-pointer text-[22px] hover:bg-gray-200 "><i class="ri-stack-line"></i> Category <i class="ri-arrow-down-s-fill "></i></button>
+				<div class="text-center text-[20px] "><i class="ri-caravan-line"></i> Free Delivery</div>
+				<div class="text-center text-[20px]">Exclusive Offers</div>
 			</div>
 		</nav>
 		
 		<main>
 			<section>
 				<div class=" h-[500px] w-full mt-6">
-					<img src="https://www.bigbasket.com/media/uploads/banner_images/hp_bcd_m_bcd_250923_400.jpg?tr=w-1130,q-80" class="w-full">
+					<img src="https://www.bigbasket.com/media/uploads/banner_images/hp_bcd_m_bcd_250923_400.jpg?tr=w-1130,q-80" class="w-full h-full">
 				</div>
 			</section>
 			
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Your Daily Staples</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center content-center">
-					<div class=" rounded-[10px]  w-[150px] h-[180px]">
+				<div class="w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center">
+					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40120175_9-fortune-chakki-fresh-atta-100-atta-0-maida.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -58,7 +58,7 @@
 						
 					</div>
 					
-					<div class="    w-[150px] h-[180px]">
+					<div class="ease-in-out hover:scale-105 duration-200 w-[150px] h-[180px]">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40099239_10-bb-royal-chakki-fresh-wheat-atta-fortified.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -66,7 +66,7 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="ease-in-out hover:scale-105 duration-200 w-[150px] h-[180px]">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40236231_5-aashirvaad-select-sharbati-atta-100-mp-whole-wheat-rotis-stay-softer-for-longer.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -74,7 +74,7 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="ease-in-out duration-200 hover:scale-105 w-[150px] h-[180px]">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/124657_11-pillsbury-atta-chakki-fresh.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -82,26 +82,21 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="ease-in-out duration-200 hover:scale-105 w-[150px] h-[180px]">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40243784_4-vikram-mills-fresh-chakki-atta-for-soft-nutritious-roti.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
 						<p class="text-[14px] mt-1 ">Vikram Mills <i class="ri-dice-1-line" style="color:#00A03B;margin-left:21px;font-size:18px"></i>  Chakki Atta</p>
 						
 					</div>
-					
-					
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
 				</div>
 			</section>
 			
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Daily Products</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center content-center">
-					<div class=" rounded-[10px]  w-[150px] h-[180px]">
+				<div class="w-full cursor-pointer mt-5  grid grid-cols-5  place-items-center content-center">
+					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40075197_12-daawat-basmati-rice-rozana-super-90.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -109,7 +104,7 @@
 						
 					</div>
 					
-					<div class="    w-[150px] h-[180px]">
+					<div class="w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/190594_9-india-gate-basmati-rice-super.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -117,7 +112,7 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40022617_11-fortune-rozana-basmati-rice-suitable-for-daily-cooking.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -125,7 +120,7 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/204002_6-india-gate-basmati-rice-classic.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -133,68 +128,163 @@
 						
 					</div>
 					
-					<div class="   w-[150px] h-[180px]">
+					<div class="w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40131417_2-india-gate-rice-jeera.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
 						<p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p>
 						
 					</div>
-					
-					
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
 				</div>
 			</section>
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Beverages</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center content-center">
-					<div class=" rounded-[10px]  w-[150px] h-[130px]">
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_health-drinks-&-supplements_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<!-- <p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p> -->
 						
 					</div>
 					
-					<div class="    w-[150px] h-[130px]">
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_tea-&-coffee_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
-						</div>
-						<!-- <p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p> -->
-						
+						</div>						
 					</div>
 					
-					<div class="   w-[150px] h-[130px]">
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_flavoured-&-soya-milk_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<!-- <p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p> -->
-						
 					</div>
 					
-					<div class="   w-[150px] h-[130px]">
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_energy-drinks_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<!-- <p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p> -->
-						
 					</div>
 					
-					<div class="   w-[150px] h-[130px]">
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_soft-drinks-&-more_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<!-- <p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p> -->
-						
+					</div>
+				</div>
+			</section>
+			
+			<section>
+				<h2 class="text-2xl mt-6 ms-19">Snacks Store</h2>
+				
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+					<div class="rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/09ece9f7-7ac9-4d1e-afbb-f8ac572add38/hp_sbf_m_biscuits-&-namkeens_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
 					</div>
 					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/09ece9f7-7ac9-4d1e-afbb-f8ac572add38/hp_sbf_m_breakfast-cereals_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
 					
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
-					<!-- <div class="border h-[200px] w-[100%]"></div> -->
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/09ece9f7-7ac9-4d1e-afbb-f8ac572add38/hp_sbf_m_pasta-sauces-&-more_480_270723.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/09ece9f7-7ac9-4d1e-afbb-f8ac572add38/hp_sbf_m_sweet-cravings_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-25">
+							<img src="https://www.bbassets.com/media/uploads/p/m/40099224_16-mccain-mini-samosa-cheese-pizza.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+						<p class="text-[14px] mt-1 ">Cheese Pizza Style Mini Samosa</p>
+						
+					</div>
+				</div>
+			</section>
+			
+			<section>
+				<h2 class="text-2xl mt-6 ms-19">Cleaning & Household</h2>
+				
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/fefafda6-5ef7-4ed2-8fee-2574720666d7/hp_c&h_m_cleaners_480_250723.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/fefafda6-5ef7-4ed2-8fee-2574720666d7/hp_c&h_m_detergents-&-fabric-care_480_250723.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-25">
+							<img src="https://www.bbassets.com/media/uploads/p/m/40325529_5-tide-matic-liquid-detergent-top-load-washing-machine.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+						<p class="text-[14px] mt-1 ">Tide Power Gel & Freshness</p>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/fefafda6-5ef7-4ed2-8fee-2574720666d7/hp_c&h_m_freshner_480_250723.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-25">
+							<img src="https://www.bbassets.com/media/uploads/p/m/40122556_6-godrej-aer-power-pocket-bathroom-air-fragrance-assorted.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+						<p class="text-[14px] mt-1 ">Godrej Aer Assorted Bathroom</p>
+					</div>
+				</div>
+			</section>
+			
+			<section>
+				<h2 class="text-2xl mt-6 ms-19">Beauty and Hygiene</h2>
+				
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/50aa5fc7-cfa4-4919-b3ba-064fd9aa9441/hp_b&h_m_-makeup_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/50aa5fc7-cfa4-4919-b3ba-064fd9aa9441/hp_b&h_m_minimum-30-off_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-25">
+							<img src="https://www.bbassets.com/media/uploads/p/m/40132874_7-parachute-pure-coconut-oil.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+						<p class="text-[14px] mt-1 ">Parachute Pure Coconut Oil</p>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-full">
+							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/50aa5fc7-cfa4-4919-b3ba-064fd9aa9441/hp_b&h_m_moisturiser_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+					</div>
+					
+					<div class="w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+						<div class=" h-25">
+							<img src="https://www.bbassets.com/media/uploads/p/m/40338208_2-dettol-antiseptic-liquid.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
+						</div>
+						<p class="text-[14px] mt-1 ">Dettol Antiseptic Liquid  1.3 L</p>
+					</div>
 				</div>
 			</section>
 			
@@ -202,7 +292,7 @@
 			
 			
 			<section>
-				<div class="w-full mt-22 border h-60 bg-gray-100  justify-content-center"  id="cat" popover>
+				<div class="w-full cursor-pointer mt-22 border h-60 bg-gray-100  justify-content-center"  id="cat" popover>
 					<div class="inline-block w-[180px]   ml-20">
 						<p class="text-[18px] text-center"><b>Kitchen Foodgrains</b></p>
 						<p class="text-[22px] text-center">Atta & Rice</p>
