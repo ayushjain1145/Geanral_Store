@@ -1,5 +1,5 @@
 <!DOCTYPE HTML>
-<html>
+<html class="scroll-smooth snap-both">
   <head>
 	<title>
 		Gentral store
@@ -10,33 +10,34 @@
 	
 		
 	</head>
-	<body class="m-0">
+	<body class="m-">
 		<nav class="sticky top-0 bg-white">
-			<div class=" w-full bg-white-500 h-13 grid grid-cols-[13%_35%_32%] gap-[10%] items-center content-center"  >
+			<div class=" w-full bg-white-500 h-15 grid grid-cols-3 place-content-evenly content-center shadow shadow-gray-300/80"  >
 				
-				<div class="  text-2xl text-center font-mono content-center">
-					Open Mart
+				<div class="text-2xl text-center font-mono content-center">
+					<i class="ri-store-2-line"></i> Open Mart
 				</div>
-				
-				<div class=" content-center ">
-					<input type="text" class="rounded-md pl-4 outline-0  w-full h-9 text-[18px]" Style="border:1px solid #C5C1C1" placeholder="Search Your Favrit Products Shop Now">
-				</div>
+								<!-- <button type="button" popovertarget="cat" class="text-center rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line"></i> Category <i class="ri-arrow-down-s-fill "></i></button> -->
+
+				<!-- <div class=" content-center "> -->
+					<!-- <input type="text" class="rounded-md pl-4 outline-0  w-full h-9 text-[18px]" Style="border:1px solid #C5C1C1" placeholder="Search Your Favrit Products Shop Now"> -->
+				<!-- </div> -->
 				
 				<div class=" h-10  text-[20px] grid grid-cols-4 text-center font-mono content-center">
-					<div class="mt-0 hover:scale-105"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Order</p></div>
+					<div class="mt-0 hover:scale-105 "> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="mt-[-10px]">Order</a></p></div>
 					<div class="hover:scale-105"><i class="ri-luggage-cart-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Cart</p></div>
 					<div class="hover:scale-105"><i class="ri-user-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Profile</p></div>
-					<div class="hover:scale-105"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">About</p></div>
-					<!-- Placeorder <i class="ri-luggage-cart-line"></i> Cart <i class="ri-user-fill"></i>Profile  -->
+					<div class="hover:scale-105"><a href="#about" class="no-underline text-black-50"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">About</a></p></div>
 				</div>
+				
 			</div>
 			
 			
-			<div class="grid grid-cols-4 bg-white-00 content-center justify-items-center h-10" style="border-bottom:1px solid grey">
-				<button type="button" popovertarget="cat" class="text-center rounded-[5px] cursor-pointer text-[22px] hover:bg-gray-200 "><i class="ri-stack-line"></i> Category <i class="ri-arrow-down-s-fill "></i></button>
-				<div class="text-center text-[20px] "><i class="ri-caravan-line"></i> Free Delivery</div>
-				<div class="text-center text-[20px]">Exclusive Offers</div>
-			</div>
+			<!-- <div class="grid grid-cols-4 bg-white-00 content-center justify-items-center  h-10" style="border-bottom:1px solid grey"> -->
+				<!-- <button type="button" popovertarget="cat" class="text-center rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line"></i> Category <i class="ri-arrow-down-s-fill "></i></button> -->
+				<!-- <div class="text-center text-[20px] "><i class="ri-caravan-line"></i> Free Delivery</div> -->
+				<!-- <div class="text-center text-[20px]">Exclusive Offers</div> -->
+			<!-- </div> -->
 		</nav>
 		
 		<main>
@@ -47,9 +48,9 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19">Your Daily Staples</h2>
+				<h2  class="text-2xl mt-6 ms-19">Your Daily Staples</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center ">
+				<div class="w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center " id="Atta">
 					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105   ">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40120175_9-fortune-chakki-fresh-atta-100-atta-0-maida.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
@@ -95,7 +96,7 @@
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Daily Products</h2>
 				
-				<div class="w-full cursor-pointer mt-5  grid grid-cols-5  place-items-center content-center">
+				<div class="w-full cursor-pointer mt-5  grid grid-cols-5  place-items-center content-center" id="Rice">
 					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40075197_12-daawat-basmati-rice-rozana-super-90.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
@@ -140,7 +141,7 @@
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Beverages</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" id="">
 					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/e4a9856b-dc3f-4927-a5a1-8edfe8d7dc38/hp_bev_m_health-drinks-&-supplements_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
@@ -177,7 +178,7 @@
 			<section>
 				<h2 class="text-2xl mt-6 ms-19">Snacks Store</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" id="sna">
 					<div class="rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/09ece9f7-7ac9-4d1e-afbb-f8ac572add38/hp_sbf_m_biscuits-&-namkeens_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
@@ -213,10 +214,10 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19">Cleaning & Household</h2>
+				<h2  class="text-2xl mt-6 ms-19">Cleaning & Household</h2>
 				
-				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
-					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" >
+					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105" id="cle">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/fefafda6-5ef7-4ed2-8fee-2574720666d7/hp_c&h_m_cleaners_480_250723.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -254,7 +255,7 @@
 				<h2 class="text-2xl mt-6 ms-19">Beauty and Hygiene</h2>
 				
 				<div class="w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
-					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
+					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105" id="but">
 						<div class=" h-full">
 							<img src="https://www.bigbasket.com/media/customPage/b01eee88-e6bc-410e-993c-dedd012cf04b/91e53046-98e0-4c5b-ae53-7d073e5210e1/50aa5fc7-cfa4-4919-b3ba-064fd9aa9441/hp_b&h_m_-makeup_480_250923.jpg?tr=w-480,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -325,10 +326,10 @@
 				</div>
 			</section>
 			
-			<section>
+			<section id="order">
 			
-				<h2 class="text-2xl mt-20 ms-19">Create order list</h2>
-				<form>
+				<h2 class="text-2xl mt-20 ms-19" >Create order list</h2>
+				<form method="post">
 				
 					<div class=" w-full  mt-10 grid grid-cols-4 gap-20 content-center place-content-evenly grid-wrap-wrap">
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
@@ -337,10 +338,10 @@
 							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
 								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div>
+							<div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div>
 							<p class="text-[22px] ms-6 mt-2">Atta Order Now</p>
 							
-							<select name="Atta" class=" mt-[8px] bg-red-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39">
+							<select name="Atta" class=" mt-[8px] bg-red-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39" >
 								 <option value="Fortune Atta" >Fortune Atta</option>
 								 <option value="bb Royal">bb Royal Atta</option>
 								 <option value="Aashirvaad" selected>Aashirvaad Atta</option>
@@ -599,7 +600,7 @@
 							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Cleaning Products Pack of 1Kg</div>							
 							<p class="text-[22px] ms-6 mt-2">Cleaning  Order Now</p>
 							
-							<select name="Cleaning Detergent & Bars"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<select name="Cleaning Detergent & Bars"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39" >
 								<optgroup label="Detergent & Bars">
 								 <option value="Amul Milk" >Surf Excel Detergent</option>
 								 <option value="Mother Dairy">Tide Power Gel</option>
@@ -629,17 +630,17 @@
 			</section>
 			
 			
-			<footer>
+			<footer id="about">
 				<div class="w-full bg-gray-300 mt-10   grid grid-cols-4 place-content-evenly">
 					<div class="  ">
 						<p class="text-[22px] mt-3 text-center font-bold"><i class="ri-sticky-note-line"></i> Open Mart</p>
-						<p class="text-[20px] ms-4">Daily Needs all Products in diffrents Category. branded prouducts and return policy ordered Products Delivery with in 24 hours.</p>
+						<p class="text-[18px] ms-4">Daily Needs all Products in diffrents Category. branded prouducts and return policy ordered Products Delivery with in 24 hours.</p>
 						<!-- <a  class="text-decoration-none" href="#web"><button class="border fs-5 ms-4 rounded-3 text-center mt-3" style="width:190px;height:35px;background-color:#FF6500"><i class="ri-book-open-line"></i> Explor Notes</button></a> -->
 					</div>
 					
-					<div class="  text-[22px] " >
+					<div class="  text-[18px] " >
 						<list>
-							<ul class="ms-3 fs-5 mt-4"><b>Explore</b> </ul>
+							<ul class="ms-3 fs-5 mt-4 text-[22px]"><b>Explore</b> </ul>
 							<ul class="ms-3 fs-5 ">Kitchen Foodgrains </ul>
 							<ul class="ms-3 fs-5 ">Bakery & Dairy </ul>
 							<ul class="ms-3 fs-5 ">Snacks & Drinks </ul>
@@ -648,9 +649,9 @@
 						</list>
 					</div>
 					
-					<div class="  text-[22px]" >
+					<div class="  text-[18px]" >
 						<list>
-							<ul class="ms-3 fs-5 mt-4"><b>Open Mart </b> </ul>
+							<ul class="ms-3 fs-5 mt-4 text-[22px]"><b>Open Mart </b> </ul>
 							<ul class="ms-3 fs-5 ">Dashboard </ul>
 							<ul class="ms-3 fs-5 ">Community Service </ul>
 							<ul class="ms-3 fs-5 ">Order Products </ul>
@@ -659,9 +660,9 @@
 						</list>
 					</div>
 					
-					<div class=" text-[22px] " >
+					<div class=" text-[18px] " >
 						<list>
-							<ul class="ms-3 fs-5 mt-4"><b>Help & information</b> </ul>
+							<ul class="ms-3 fs-5 mt-4 text-[22px]"><b>Help & information</b> </ul>
 							<ul class="ms-3 fs-5 ">About & FAQ </ul>
 							<ul class="ms-3 fs-5 ">Share feedback </ul>
 							<ul class="ms-3 fs-5 ">Privacy & terms </ul>
@@ -676,56 +677,55 @@
 			</footer>
 			
 			<section>
-				<div class="w-full cursor-pointer mt-22 border h-60 bg-gray-100  justify-content-center"  id="cat" popover>
-					<div class="inline-block w-[180px]   ml-20">
-						<p class="text-[18px] text-center"><b>Kitchen Foodgrains</b></p>
-						<p class="text-[22px] text-center">Atta & Rice</p>
-						<p class="text-[22px] text-center">Dals & Pulses</p>
-						<p class="text-[22px] text-center">Masalas & Spices</p>
-						<p class="text-[22px] text-center">Salt & Sugar</p>
-						<p class="text-[22px] text-center"> Oils & Ghee</p>
-						<p class="text-[22px] text-center">Dry Fruits</p>
-						<!-- <p class="text-[22px] text-center">Poha, Sabudana </p> -->
+				<div class="w-full cursor-pointer mt-22  h-60 bg-gray-100  justify-content-center"  id="cat" popover>
+					<div class="inline-block w-[180px]   ml-20"><a href="#Atta" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Kitchen Foods</b></p>
+						<p class="text-[20px] text-center">Atta & Rice</p>
+						<p class="text-[20px] text-center">Dals & Pulses</p>
+						<p class="text-[20px] text-center">Masalas & Spices</p>
+						<p class="text-[20px] text-center">Salt & Sugar</p>
+						<p class="text-[20px] text-center"> Oils & Ghee</p>
+						<p class="text-[20px] text-center">Dry Fruits</p></a>
 					</div>
-					<div class="inline-block w-[180px]   ml-20">
-						<p class="text-[20px] text-center"><b>Bakery & Dairy</b></p>
-						<p class="text-[22px] text-center">Breads & Pavs</p>
+					<div class="inline-block w-[180px]   ml-20"><a href="#Rice" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Bakery & Dairy</b></p>
+						<p class="text-[20px] text-center">Breads & Pavs</p>
 						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[22px] text-center"> Biscuits & Khar</p>
-						<p class="text-[22px] text-center">Cakes & Pastries</p>
-						<p class="text-[22px] text-center">Cream Rolls</p>
-						<p class="text-[22px] text-center">Milk & Cheese</p>
-						<p class="text-[22px] text-center">Buttermilk & Lassi</p>
+						<p class="text-[20px] text-center"> Biscuits & Khar</p>
+						<p class="text-[20px] text-center">Cakes & Pastries</p>
+						<p class="text-[20px] text-center">Cream Rolls</p>
+						<p class="text-[20px] text-center">Milk & Cheese</p>
+						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
 					</div>
-					<div class="inline-block w-[180px]  ml-20">
-						<p class="text-[20px] text-center"><b>Snacks & Drinks</b></p>
-						<p class="text-[22px] text-center">Noodle & Pasta,</p>
+					<div class="inline-block w-[180px]  ml-20"><a href="#sna" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Snacks & Drinks</b></p>
+						<p class="text-[20px] text-center">Noodle & Pasta,</p>
 						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[22px] text-center">  Namkeen</p>
-						<p class="text-[22px] text-center">Spreads Ketchup</p>
-						<p class="text-[22px] text-center">Chocolates </p>
-						<p class="text-[22px] text-center">Soft Drinks</p>
-						<p class="text-[22px] text-center">Buttermilk & Lassi</p>
+						<p class="text-[20px] text-center">  Namkeen</p>
+						<p class="text-[20px] text-center">Spreads Ketchup</p>
+						<p class="text-[20px] text-center">Chocolates </p>
+						<p class="text-[20px] text-center">Soft Drinks</p>
+						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
 					</div>
-					<div class="inline-block w-[180px]  ml-20">
-						<p class="text-[20px] text-center"><b>Beauty & Hygiene</b></p>
-						<p class="text-[22px] text-center">Hair Care</p>
+					<div class="inline-block w-[180px]  ml-20"><a href="#but" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Beauty </b></p>
+						<p class="text-[20px] text-center">Hair Care</p>
 						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[22px] text-center">Health Care</p>
-						<p class="text-[22px] text-center">Makeup</p>
-						<p class="text-[22px] text-center">Baby Care</p>
-						<p class="text-[22px] text-center">Soft Drinks</p>
-						<p class="text-[22px] text-center">Buttermilk & Lassi</p>
+						<p class="text-[20px] text-center">Health Care</p>
+						<p class="text-[20px] text-center">Makeup</p>
+						<p class="text-[20px] text-center">Baby Care</p>
+						<p class="text-[20px] text-center">Soft Drinks</p>
+						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
 					</div>
-					<div class="inline-block w-[180px]  ml-20">
-						<p class="text-[20px] text-center"><b>Cleaning </b></p>
-						<p class="text-[22px] text-center">Detergent</p>
+					<div class="inline-block w-[180px]  ml-20"><a href="#cle" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Cleaning </b></p>
+						<p class="text-[20px] text-center">Detergent</p>
 						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[22px] text-center">Detergent Bars</p>
-						<p class="text-[22px] text-center">Dishwash Liquids</p>
-						<p class="text-[22px] text-center">Shampos</p>
-						<p class="text-[22px] text-center">Paper Napkin</p>
-						<p class="text-[22px] text-center">Buckets & Mugs</p>
+						<p class="text-[20px] text-center">Detergent Bars</p>
+						<p class="text-[20px] text-center">Dishwash Liquids</p>
+						<p class="text-[20px] text-center">Shampos</p>
+						<p class="text-[20px] text-center">Paper Napkin</p>
+						<p class="text-[20px] text-center">Buckets & Mugs</p></a>
 					</div>
 				</div>
 				
