@@ -336,11 +336,11 @@
 				</div>
 			</section>
 			
-			<section >
+			<section>
 			
 				<h2 class="text-2xl mt-20 ms-19" >Create order list</h2>
 				
-					<div class=" w-full  mt-10 grid grid-cols-4 gap-20 content-center justify-content-between grid-wrap-wrap">
+					<div class=" w-full  mt-10 grid grid-cols-4 gap-20 content-center justify-content-between grid-wrap-wrap" id="order">
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
 							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
@@ -352,7 +352,7 @@
 							
 							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
 							
-							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">1kg</button>
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
 							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
 							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">10kg</button>
 							
@@ -367,42 +367,54 @@
 							<p class="text-[18px] font-medium ms-6 mt-2">₹ 65  <del class="text-[16px] text-gray-900 ms-2"> ₹ 85</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
 							
 							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
-							<button class="w-[90%] text-center h-8 ms-[13px] mt-2 mb-2 rounded-[30px] text-[18px] bg-green-500 ">Order</button>
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlxo4J46eurub24bPAvx4fc4-2mXmQeWr7N8Po3_xMvg&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Fresh Chakki Rice  Pack of 5Kg</div>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Daawat Fresh Rice  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<p class="text-[22px] ms-6 mt-2">Rice Order Now</p>
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
 							
-							<select name="Rice" class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">10kg</button>
+							
+							<select name="Rice" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								  <option value="Daawat Rice" >Daawat Rice</option>
 								 <option value="India Gate Rice">India Gate Rice</option>
 								 <option value="Fortune Basmati Rice" selected>Basmati Rice </option>
 								 <option value="India Gate Sherbati Rice">Sharbati Rice</option>
 								 <option value="Jeera Rice">Jeera Rice</option>
 							</select><br>
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 85  <del class="text-[16px] text-gray-900 ms-2"> ₹ 105</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
-						<div class="border  rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
+						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHsWuTnd6WlnmG1rXtDWbZlrGu5DFE7hqKcXiNgYdKLg&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Dals & Salt Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Dals & Salt Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Dals & Pulses  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Rice"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">10kg</button>
+							
+							<select name="Rice"  class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								 <optgroup label="Dals">
 								 <option value="Daawat Rice" >Moong Dal</option>
 								 <option value="Arhar Dal">Arhar Dal</option>
@@ -417,41 +429,58 @@
 								 
 							</optgroup>	
 							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 82  <del class="text-[16px] text-gray-900 ms-2"> ₹ 95</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
+						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://media.istockphoto.com/id/1218693828/photo/wooden-bowl-with-mixed-nuts-on-rustic-table-top-view-healthy-food-and-snack.jpg?s=612x612&w=0&k=20&c=89-ko7nwlcqM6HPvwaQ3tZus4apArtwHkFAB0IxPQpo=" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Dry Fruits Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Dry Fruits Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Healthy Dry Fruits  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Rice"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
+							
+							<select name="Dry Fruits" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								 <option value="Bddam" >Bddam</option>
 								 <option value="Pista Kernel">Pista Kernel </option>
 								 <option value="Kaju " selected>Kaju </option>
 								 <option value="Dates/Kharjura">Dates/Kharjura</option>
 								  <option value="Phool Makhana">Phool Makhana</option> 
-								 </select> 
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 699  <del class="text-[16px] text-gray-900 ms-2"> ₹ 855</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTbiESr-imW5AD9CtkFBkMfxoBXNw9AzKtx4hb3GJI7pmfuIoOC-NwCeIP&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Ghee & Sugar Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Ghee & Sugar Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Fresh Desi Ghee  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Ghee & Sugar"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
+							
+							<select name="Dry Fruits" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								<optgroup label="Ghee">
 								 <option value="Gowardhan Ghee" >Gowardhan Ghee</option>
 								 <option value="Patanjali Ghee">Patanjali Ghee</option>
@@ -465,43 +494,58 @@
 								 <option value="Brown Sugar" selected>Brown Sugar</option>
 								 <option value="Amul Ghee">Fortune Sugar</option>
 							</optgroup>
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 399  <del class="text-[16px] text-gray-900 ms-2"> ₹ 599</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV95BojjRmPdH3cPbScNgnauT3kCbiAilOBtqpMp6dbcczPZ15-GSMuzw&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Masalas & Spices Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Masalas items  Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Kitchen Masalas  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Masalas & Spices"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
-								 <option value="Haldi Powder" >Haldi Powder</option>
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3kg</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5kg</button>
+							
+							<select name="Masalas" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
+								  <option value="Haldi Powder" >Haldi Powder</option>
 								 <option value="Mirch Powder">Mirch Powder</option>
 								 <option value="Jeera" selected>Jeera</option>
 								 <option value="Methi">Methi</option>
+							</select><br>
 							
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 159  <del class="text-[16px] text-gray-900 ms-2"> ₹ 199</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJfo3KOloU-8fQNwGuGi09pMrr1XouZFPqnyud3LJAlO-bT62Sy9nEfc&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Bakery & Dairy Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Bakery items  Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Daily Bakery Dairy<span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Bakery & Dairy"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5Pk</button>
+							
+							<select name="Bakery" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								<optgroup label="Dairy">
 								 <option value="Amul Milk" >Amul Milk</option>
 								 <option value="Mother Dairy">Mother Dairy</option>
@@ -514,24 +558,31 @@
 								 <option value="Brads">Brads</option>
 								 <option value="Toes" selected>Toes</option>
 								 <option value="Biscuits">Biscuits</option>
-								
 							</optgroup>	
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 399  <del class="text-[16px] text-gray-900 ms-2"> ₹ 599</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://static.vecteezy.com/system/resources/previews/026/544/018/non_2x/snack-product-set-fast-food-snacks-drinks-nuts-chips-cracker-juice-sandwich-isolated-on-white-background-unhealthy-junk-food-flat-illustration-in-vector.jpg" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Snacks & Drinks Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Snacks items Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2"> Snacks & Drinks<span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Snacks & Drinks"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5Pk</button>
+							
+							<select name="Bakery" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								<optgroup label="Snacks">
 								 <option value="Amul Milk" >Noodle & Pasta</option>
 								 <option value="Mother Dairy">Kurkure</option>
@@ -549,22 +600,30 @@
 								 <option value="Biscuits">Sting</option>
 								
 							</optgroup>	
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 18  <del class="text-[16px] text-gray-900 ms-2"> ₹ 20</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRE6Mdv5cowzceMa5niXoVI8X1Jxrge9smT6IlYldSmw&s" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Beauty & Hygiene Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Beauty  items Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2"> Beauty & Hygiene<span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Beauty & Hygiene"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3Pk</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5Pk</button>
+							
+							<select name="Beauty" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								<optgroup label="Hair Oil">
 								 <option value="Amul Milk" >Coconut Hair Oil</option>
 								 <option value="Mother Dairy">Amla Hair Oil</option>
@@ -581,45 +640,62 @@
 								 <option value="Biscuits">Hansaplast Dressings</option>
 								 <option value="Biscuits">Dettol Antiseptic Liquid</option>
 								
+							</optgroup>
+								
 							</optgroup>	
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 18  <del class="text-[16px] text-gray-900 ms-2"> ₹ 20</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy629TFHv1z88uNJGAWS-Qw_miKx1PCxz46MzuBmR8Y0ekUm_Mq6-5rBKQ&s=10" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Cooking Olis Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Cooking Olis Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Cooking Olis  <span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Beauty & Hygiene"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39">
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1Lt</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3Lt</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5Lt</button>
+							
+							<select name="Dry Fruits" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								 <option value="Amul Milk" >Freedom Refined Sunflower Oil</option>
 								 <option value="Mother Dairy">Fortune Kachi Ghani Oil</option>
 								 <option value="Gokul Milk" selected>Sunfarma Cooking Oil </option>
 								 <option value="Devgiri Milk">Gemini Refined Sunflower Oil</option>
 								 <option value="Devgiri Milk">Fortune Sunlite Refined Oil </option>
+							</select><br>
 							
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 199  <del class="text-[16px] text-gray-900 ms-2"> ₹ 235</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
 						
 						<div class="border   rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80">
 							
-							<div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>
-							
-							<div class=" w-[69px] h-[69px] mt-[0px] ms-[20px] rounded-[10px] inline-block">
-								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTShvvaoN2SN1jY2AWJImm003ozzOvVjn8I26zh-PZ1gMyYtc1b_1NCOJQ&s=10" class="w-full h-full rounded-[10px]">
-								
+							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+								<img src="https://c8.alamy.com/comp/B2E8WY/household-cleaning-products-next-to-a-mop-and-bucket-B2E8WY.jpg" class="w-full h-full rounded-[10px]">
 							</div>
-							<div class="inline-block text-[18px] w-36 mt-[0px] ms-2">Cleaning Products Pack of 1Kg</div>							
-							<p class="text-[22px] ms-6 mt-2">Cleaning  Order Now</p>
+							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
+							<p class="text-[18px] font-medium ms-6 mt-2">Home Cleaning itm<span class="text-right ms-10 text-[16px] font-normal"><i class="ri-star-fill text-yellow-500"></i> 5.9</span></p>
 							
-							<select name="Cleaning Detergent & Bars"  class=" mt-[8px] bg-red-300 ms-[20px] outline-0 text-[18px] rounded-[5px] w-39" >
+							<p class="text-[16px] text-gray-800 ms-6 mt-2">Select Pack Size </p>
+							
+							<button type="button" class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3 hover:border-green-500" >1Pc</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">3Pc</button>
+							<button class=" rounded-[5px] text-gray-600 text-center w-[38px] border-gray-500 h-[30px] shadow shadow-gray-500/80 ms-5 mt-3">5Pc</button>
+							
+							<select name="Beauty" class=" mt-5 text-gray-600 border border-gray-300 outline-0 ms-[20px] text-[18px] rounded-[5px] w-39 ">
 								<optgroup label="Detergent & Bars">
 								 <option value="Amul Milk" >Surf Excel Detergent</option>
 								 <option value="Mother Dairy">Tide Power Gel</option>
@@ -637,20 +713,93 @@
 								 <option value="Biscuits">Liao Floor Brush & Dustpan</option>
 								
 							</optgroup>	
-							</select>	
-							<input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span>
+								
+							</optgroup>	
+							</select><br>
+							
+							<p class="text-[18px] font-medium ms-6 mt-2">₹ 99  <del class="text-[16px] text-gray-900 ms-2"> ₹ 120</del> <span class="text-right ms-10 text-[16px] text-green-500 text-shadow-[2px_3px_9px_green]">15% OFF</span></p>
+							
+							<!-- <input type="checkbox" name="Order" value="Order" class="font-bold text-[20px] ms-42 border  text-right"><span class="text-[18px] text-green-600 font-bold"> Order</span> -->
+							<button class="w-[80%] text-center h-8 ms-[25px] mt-3 mb-5 rounded-[30px] text-[20px] text-gray-50 bg-green-500 foucs:bg-red-800  focus:border-sky-500 hover:translate-x-2 duration-200 ease-linear" type="button">Order <i class="ri-arrow-right-long-fill"></i></button>
 						</div>
+
 					</div>
-					<button class="border cursor-pointer border-gray-400 bg-gray-300 w-25 h-10 mt-5 ms-60 text-[18px] rounded-[10px] "><i class="ri-eye-fill"></i> Preview</button>
-					<button class="border border-gray-400 cursor-pointer bg-gray-300 w-30 h-10 mt-5 text-[18px] rounded-[10px] ms-10 " type="submit"> submit Order</button>
 					
-				</form>	
 				
 			</section>
 			
 			
-			<footer id="about">
-				<div class="w-full bg-gray-300 mt-10   grid grid-cols-4 place-content-evenly">
+			<section>
+				<div class="w-full cursor-pointer mt-16  h-60 bg-gray-100  justify-content-center"  id="cat" popover>
+				
+				<div class="border border-gray-200 shadow shadow-gray-300/80 w-[30%] h-10 rounded-[30px] ms-[29%] mt-3 mb-3	">
+					<input type="text" placeholder="Search Daily Needs itams,Products" class="w-[85%] h-full p-3 text-[18px] rounded-[30px] outline-0 ">
+					<span class="text-[23px]"><i class="ri-search-line"></i></span>
+				</div>
+					<div class="inline-block w-[180px] text-[18px]  ml-20"><a href="#Atta" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Kitchen Foods</b></p>
+						<p class=" text-center">Atta & Rice</p>
+						<p class=" text-center">Dals & Pulses</p>
+						<p class=" text-center">Masalas & Spices</p>
+						<p class=" text-center">Salt & Sugar</p>
+						<p class=" text-center"> Oils & Ghee</p>
+						<p class=" text-center">Dry Fruits</p></a>
+					</div>
+					<div class="inline-block w-[180px] text-[18px] ml-20"><a href="#Rice" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Bakery & Dairy</b></p>
+						<p class="text-center">Breads & Pavs</p>
+						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
+						<p class="text-center"> Biscuits & Khar</p>
+						<p class="text-center">Cakes & Pastries</p>
+						<p class="text-center">Cream Rolls</p>
+						<p class="text-center">Milk & Cheese</p>
+						<p class=" text-center">Buttermilk & Lassi</p></a>
+					</div>
+					<div class="inline-block w-[180px] text-[18px] ml-20"><a href="#sna" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Snacks & Drinks</b></p>
+						<p class="text-center">Noodle & Pasta,</p>
+						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
+						<p class="text-center">  Namkeen</p>
+						<p class="text-center">Spreads Ketchup</p>
+						<p class="text-center">Chocolates </p>
+						<p class="text-center">Soft Drinks</p>
+						<p class="text-center">Buttermilk & Lassi</p></a>
+					</div>
+					<div class="inline-block w-[180px] text-[18px] ml-20"><a href="#but" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Beauty </b></p>
+						<p class="text-center">Hair Care</p>
+						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
+						<p class="text-center">Health Care</p>
+						<p class="text-center">Makeup</p>
+						<p class="text-center">Baby Care</p>
+						<p class="text-center">Soft Drinks</p>
+						<p class="text-center">Buttermilk & Lassi</p></a>
+					</div>
+					<div class="inline-block w-[180px] text-[18px] ml-20"><a href="#cle" class="no-underline text-black-50">
+						<p class="text-[22px] text-center"><b>Cleaning </b></p>
+						<p class="text-center">Detergent</p>
+						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
+						<p class="text-center">Detergent Bars</p>
+						<p class="text-center">Dishwash Liquids</p>
+						<p class="text-center">Shampos</p>
+						<p class="text-center">Paper Napkin</p>
+						<p class="text-center">Buckets & Mugs</p></a>
+					</div>
+				</div>		
+			</section>
+			
+			
+			<section>
+				<div class="border w-[90%] h-[200px] mt-[10%] ms-[5%] mb-2">
+					<h2 class="text-center text-3xl"><span class="text-red-400">Trust</span> & <span class="text-red-400">Speciality</span></h2>
+				</div>
+			</section>
+		</main>
+		
+		
+		<footer id="about">
+		
+				<div class="w-full bg-slate-950 text-gray-50 mt-10   grid grid-cols-4 place-content-evenly">
 					<div class="  ">
 						<p class="text-[22px] mt-3 text-center font-bold"><i class="ri-sticky-note-line"></i> Open Mart</p>
 						<p class="text-[18px] ms-4">Daily Needs all Products in diffrents Category. branded prouducts and return policy ordered Products Delivery with in 24 hours.</p>
@@ -690,66 +839,9 @@
 					</div>
 				</div>
 				
-				<div class="w-full bg-gray-300 mt-0 mb-0  ">
+				<div class="w-full bg-gray-300 mt-0 mb-0 bg-slate-950 text-gray-50">
 					<p class="text-[18px] text-center">Copyright © 2025-2027 Supermarket Grocery Supplies Pvt Ltd</p>
 				</div>
-			</footer>
-			
-			<section>
-				<div class="w-full cursor-pointer mt-16  h-60 bg-gray-100  justify-content-center"  id="cat" popover>
-					<div class="inline-block w-[180px] text-[18px]  ml-20"><a href="#Atta" class="no-underline text-black-50">
-						<p class="text-[22px] text-center"><b>Kitchen Foods</b></p>
-						<p class=" text-center">Atta & Rice</p>
-						<p class=" text-center">Dals & Pulses</p>
-						<p class=" text-center">Masalas & Spices</p>
-						<p class=" text-center">Salt & Sugar</p>
-						<p class=" text-center"> Oils & Ghee</p>
-						<p class=" text-center">Dry Fruits</p></a>
-					</div>
-					<div class="inline-block w-[180px]   ml-20"><a href="#Rice" class="no-underline text-black-50">
-						<p class="text-[22px] text-center"><b>Bakery & Dairy</b></p>
-						<p class="text-[20px] text-center">Breads & Pavs</p>
-						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[20px] text-center"> Biscuits & Khar</p>
-						<p class="text-[20px] text-center">Cakes & Pastries</p>
-						<p class="text-[20px] text-center">Cream Rolls</p>
-						<p class="text-[20px] text-center">Milk & Cheese</p>
-						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
-					</div>
-					<div class="inline-block w-[180px]  ml-20"><a href="#sna" class="no-underline text-black-50">
-						<p class="text-[22px] text-center"><b>Snacks & Drinks</b></p>
-						<p class="text-[20px] text-center">Noodle & Pasta,</p>
-						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[20px] text-center">  Namkeen</p>
-						<p class="text-[20px] text-center">Spreads Ketchup</p>
-						<p class="text-[20px] text-center">Chocolates </p>
-						<p class="text-[20px] text-center">Soft Drinks</p>
-						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
-					</div>
-					<div class="inline-block w-[180px]  ml-20"><a href="#but" class="no-underline text-black-50">
-						<p class="text-[22px] text-center"><b>Beauty </b></p>
-						<p class="text-[20px] text-center">Hair Care</p>
-						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[20px] text-center">Health Care</p>
-						<p class="text-[20px] text-center">Makeup</p>
-						<p class="text-[20px] text-center">Baby Care</p>
-						<p class="text-[20px] text-center">Soft Drinks</p>
-						<p class="text-[20px] text-center">Buttermilk & Lassi</p></a>
-					</div>
-					<div class="inline-block w-[180px]  ml-20"><a href="#cle" class="no-underline text-black-50">
-						<p class="text-[22px] text-center"><b>Cleaning </b></p>
-						<p class="text-[20px] text-center">Detergent</p>
-						<!-- <p class="text-[22px] text-center">Gourmet Breads</p> -->
-						<p class="text-[20px] text-center">Detergent Bars</p>
-						<p class="text-[20px] text-center">Dishwash Liquids</p>
-						<p class="text-[20px] text-center">Shampos</p>
-						<p class="text-[20px] text-center">Paper Napkin</p>
-						<p class="text-[20px] text-center">Buckets & Mugs</p></a>
-					</div>
-				</div>
-				
-				
-			</section>
-		</main>
+		</footer>
 	</body>
 </html>	
