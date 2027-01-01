@@ -5,13 +5,53 @@
 			Gentral store
 		</title>
 		
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 			<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
 			
 			<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-			
+			<Style>
+				@media screen and (max-width:1115px){
+					.med{
+						display:grid;
+						grid-template-columns:auto auto auto;
+					}
+				}
+				@media screen and (max-width:910px){
+					.no{
+						display:none;
+					}
+				}
+				
+				@media screen and (max-width:770px){
+					.med{
+						display:grid;
+						grid-template-columns:auto auto;
+					}
+					.mmd{
+						display:grid;
+						grid-template-columns:auto auto auto auto;
+					}
+					
+				}
+				
+				@media screen and (max-width:700px){
+					.med{
+						display:grid;
+						grid-template-columns:auto auto;
+					}
+					.mmd{
+						display:grid;
+						grid-template-columns:auto auto auto;
+					}
+					.no{
+						display:none;
+					}
+				}	
+				
+			</Style>
 			
 	</head>
-	<body class="m-">
+	<body>
 		<nav class="sticky top-0 bg-white z-[2]">
 			<div class=" w-full bg-white-500 h-15 grid grid-cols-3 gap-[1%] place-content-center content-center shadow shadow-gray-300/80"  >
 				
@@ -22,24 +62,15 @@
 					<!-- <div class="mt-0 hover:scale-110 duration-500 ease-in-out"> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="mt-[-10px]">Order</a></p></div> -->
 				
 				<!-- </div> -->
-				<button type="button" popovertarget="cat" class=" rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line text-green-600"></i> Category <i class="ri-arrow-down-s-fill "></i></button>
+				<button type="button" popovertarget="cat" class=" w-50 rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line text-green-600"></i> Category <i class="ri-arrow-down-s-fill "></i></button>
 
-				<div class=" h-10  text-[20px] grid grid-cols-4 text-center font-mono content-center">
-					<div class="mt-0 hover:translate-y-[-2px] duration-200 ease-in-out   ease-linear"> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="no mt-[-10px]">Order</a></p></div>
+				<div class=" h-15  text-[20px] grid grid-cols-4 text-center font-mono content-center">
+					<div class=" mt-0 hover:translate-y-[-2px] duration-200 ease-in-out   ease-linear"> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="no mt-[-10px]">Order</a></p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><i class="ri-luggage-cart-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">Cart</p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><i class="ri-user-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">Profile</p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><a href="#about" class="no-underline text-black-50"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">About</a></p></div>				
 				</div>
-				<!-- <div class=" content-center "> -->
-					<!-- <input type="text" class="rounded-md pl-4 outline-0  w-full h-9 text-[18px]" Style="border:1px solid #C5C1C1" placeholder="Search Your Favrit Products Shop Now"> -->
-				<!-- </div> -->
 				
-				<!-- <div class=" h-10  text-[20px] grid grid-cols-4 text-center font-mono content-center"> -->
-					<!-- <div class="mt-0 hover:scale-105 "> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="mt-[-10px]">Order</a></p></div> -->
-					<!-- <div class="hover:scale-105"><i class="ri-luggage-cart-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Cart</p></div> -->
-					<!-- <div class="hover:scale-105"><i class="ri-user-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">Profile</p></div> -->
-					<!-- <div class="hover:scale-105"><a href="#about" class="no-underline text-black-50"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="mt-[-10px]">About</a></p></div> -->
-				<!-- </div> -->
 				
 			</div>
 			
@@ -53,20 +84,20 @@
 		
 		<main>
 			<section>
-				<div class=" h-[500px] w-full mt-6">
+				<div class=" h-[50%] w-full mt-6">
 					<img src="https://www.bigbasket.com/media/uploads/banner_images/hp_bcd_m_bcd_250923_400.jpg?tr=w-1130,q-80" class="w-full h-full">
 				</div>
 			</section>
 			
 			<section>
-				<h2  class="text-2xl mt-6 ms-19 font-bold font-medium">Your Daily Staples</h2>
+				<h2  class="text-2xl mt-6 ms-[5%] font-bold font-medium">Your Daily Staples</h2>
 				
-				<div class="mmd w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center " id="Atta">
-					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105   ">
-						<div class=" h-30">
+				<div class="mmd border w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center " id="Atta">
+					<div class=" rounded-[10px]  w-[50%]  ease-in-out duration-200 hover:scale-105   ">
+						<div class="">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40120175_9-fortune-chakki-fresh-atta-100-atta-0-maida.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<p class="text-[15px] mt-1 ms-1 font-light ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p>
+						<p class="text-[15px] mt-1 ms-1 font-light ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:3%;font-size:18px"></i> Chakki Fresh Atta</p>
 						
 					</div>
 					
@@ -78,7 +109,7 @@
 						
 					</div>
 					
-					<div class="rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40236231_5-aashirvaad-select-sharbati-atta-100-mp-whole-wheat-rotis-stay-softer-for-longer.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -94,7 +125,7 @@
 						
 					</div>
 					
-					<div class="rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40243784_4-vikram-mills-fresh-chakki-atta-for-soft-nutritious-roti.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -105,14 +136,14 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19 font-bold font-medium">Daily Products</h2>
+				<h2 class="text-2xl mt-6 ms-[5%] font-bold font-medium">Daily Products</h2>
 				
-				<div class="mmd w-full cursor-pointer mt-5  grid grid-cols-5  place-items-center content-center" id="Rice">
-					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+				<div class="mmd w-full cursor-pointer mt-5  grid grid-cols-5 gap[2%]  place-items-center content-center" id="Rice">
+					<div class=" rounded-[10px]  w-[60%]  ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40075197_12-daawat-basmati-rice-rozana-super-90.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
-						<p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i> Chakki Fresh Atta</p>
+						<p class="text-[14px] mt-1 ">Fortune  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:9px;font-size:18px"></i> Chakki Fresh Atta</p>
 						
 					</div>
 					
@@ -150,7 +181,7 @@
 				</div>
 			</section>
 			<section>
-				<h2 class="text-2xl mt-6 ms-19 font-bold font-medium">Beverages</h2>
+				<h2 class="text-2xl mt-6 ms-[5%] font-bold font-medium">Beverages</h2>
 				
 				<div class="mmd w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" id="">
 					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
@@ -187,7 +218,7 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19 font-bold font-medium">Snacks Store</h2>
+				<h2 class="text-2xl mt-6 ms-[5%] font-bold font-medium">Snacks Store</h2>
 				
 				<div class="mmd w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" id="sna">
 					<div class="rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
@@ -225,7 +256,7 @@
 			</section>
 			
 			<section>
-				<h2  class="text-2xl mt-6 ms-19 font-bold font-medium">Cleaning & Household</h2>
+				<h2  class="text-2xl mt-6 ms-[5%] font-bold font-medium">Cleaning & Household</h2>
 				
 				<div class="mmd w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center" >
 					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105" id="cle">
@@ -263,7 +294,7 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19 font-bold font-medium">Beauty and Hygiene</h2>
+				<h2 class="text-2xl mt-6 ms-[5%] font-bold font-medium">Beauty and Hygiene</h2>
 				
 				<div class="mmd w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
 					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105" id="but">
@@ -301,7 +332,7 @@
 			</section>
 			
 			<section>
-				<h2 class="text-2xl mt-6 ms-19 font-bold font-medium">Kitchen Foodgrains</h2>
+				<h2 class="text-2xl mt-6 ms-[5%] font-bold font-medium">Kitchen Foodgrains</h2>
 				
 				<div class="mmd w-full  mt-5  grid grid-cols-5  place-items-center cursor-pointer content-center">
 					<div class=" rounded-[10px]  w-[150px] h-[130px] ease-in-out duration-200 hover:scale-105">
@@ -339,13 +370,13 @@
 			
 			<section>
 			
-				<h2 class="text-2xl mt-20 ms-19 font-bold font-medium" >Create order list</h2>
+				<h2 class="text-2xl mt-20 ms-[5%] font-bold font-medium" >Create order list</h2>
 				
 					<div class="med w-full mt-10  grid grid-cols-4 gap-20  ps-10 pe-10  justify-content-between" id="order">
 						<div class="border rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80 hover:translate-y-[-10px] duration-200 ease-linear">
 							
 							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
-							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
+							<div class=" w-full h-[30%] mt-[0px]  rounded-[10px] ">
 								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpA80wfzO-eHqnt_Low4J3A8Ej642KMbWEUFSLFJbHYwTHlCGgz39AVW8&s=10" class="w-full h-full rounded-[10px]">
 							</div>
 							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
@@ -816,12 +847,11 @@
 		</main>
 		
 		
-		<footer id="about">
+		<!--<footer id="about">
 		
 				<div class="w-full bg-slate-950 text-gray-50 mt-10   grid grid-cols-5 place-content-evenly">
 					<div class="  ">
 						<p class="text-[23px] mt-3 text-center font-bold"><i class="ri-store-line"></i> Open Mart</p>
-						<!-- <p class="text-[14px] ms-4 mt-3 text-left">Daily Needs all Products in diffrents Category. branded prouducts and return policy ordered Products Delivery with in 24 hours.</p> -->
 						<a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-5" ><i class="ri-store-fill"></i> Explor Products</button></a>
 						<a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-2" ><i class="ri-map-pin-line"></i> Vist Shop</button></a>
 					</div>
@@ -875,6 +905,6 @@
 				<div class="w-full bg-gray-300 mt-0 mb-0 bg-slate-950 text-gray-50">
 					<p class="text-[18px] pt-8 text-center">Copyright © 2025-2027 Supermarket Grocery Supplies Pvt Ltd</p>
 				</div>
-		</footer>
+		</footer>-->
 	</body>
 </html>	
