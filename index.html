@@ -10,6 +10,10 @@
 			
 			<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 			<Style>
+			
+				.dv{
+					display:none;
+				}
 				@media screen and (max-width:1115px){
 					.med{
 						display:grid;
@@ -19,6 +23,15 @@
 				@media screen and (max-width:910px){
 					.no{
 						display:none;
+					}
+					.me9{
+						font-size:28px;
+					}
+					.mie{
+						font-size:52px;
+					}
+					.mii{
+						font-size:18px;
 					}
 				}
 				
@@ -31,57 +44,86 @@
 						display:grid;
 						grid-template-columns:auto auto auto auto;
 					}
-					
+					.mie{
+						font-size:46px;
+					}
+					.mii{
+						font-size:16px;
+					}
 				}
 				
-				@media screen and (max-width:700px){
-					.med{
-						display:grid;
-						grid-template-columns:auto auto;
-					}
+				@media screen and (max-width:655px){
 					.mmd{
 						display:grid;
 						grid-template-columns:auto auto auto;
 					}
-					.no{
+				}
+				@media screen and (max-width:500px){
+					.med{
+						display:grid;
+						grid-template-columns:auto;
+					}
+					.mmd{
+						display:grid;
+						grid-template-columns:auto auto ;
+					}
+					.w5{
+						margin-top:450px;
+					}
+					.mie{
+						font-size:40px;
+					}
+					.mii{
+						font-size:15px;
+					}
+					.wn5{
 						display:none;
 					}
-				}	
-				
+					.dv{
+						display:block;
+						width:30px;
+						height:25px;
+						border:0px solid Red;
+						margin-top:5px;
+						font-Size:18px;
+					}
+					.w50{
+						display:grid;
+						grid-template-columns:auto auto 5%;
+					}
+					.wf5{
+						font-size:20px;
+					}
+				}
 			</Style>
 			
 	</head>
 	<body>
 		<nav class="sticky top-0 bg-white z-[2]">
-			<div class=" w-full bg-white-500 h-15 grid grid-cols-3 gap-[1%] place-content-center content-center shadow shadow-gray-300/80"  >
+			<div class="w50 w-full bg-white-500 h-15 grid grid-cols-3 gap-[1%] place-content-center content-center shadow shadow-gray-300/80"  >
 				
-				<div class="text-2xl text-center font-mono content-center transition-linear  transition-colors ease-linear duration-700 hover:text-red-800 text-stone-400">
+				<div class="wf5 text-2xl text-center font-mono content-center transition-linear  transition-colors ease-linear duration-700 hover:text-red-800 text-stone-400">
 					<i class="ri-store-2-line text-orange-400"></i> Open Mart
 				</div>
-				<!-- <div class=" h-10  text-[20px] grid grid-cols-4 text-center font-mono content-center"> -->
-					<!-- <div class="mt-0 hover:scale-110 duration-500 ease-in-out"> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="mt-[-10px]">Order</a></p></div> -->
 				
-				<!-- </div> -->
 				<button type="button" popovertarget="cat" class=" w-50 rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line text-green-600"></i> Category <i class="ri-arrow-down-s-fill "></i></button>
 
-				<div class=" h-15  text-[20px] grid grid-cols-4 text-center font-mono content-center">
+				<div class="wn5 h-15  text-[20px] grid grid-cols-4 text-center font-mono content-center">
 					<div class=" mt-0 hover:translate-y-[-2px] duration-200 ease-in-out   ease-linear"> <a href="#order" class="no-underline text-black-50"><i class="ri-file-list-3-line" Style="margin-top:3px;font-size:28px;display:inline-block; "></i><p class="no mt-[-10px]">Order</a></p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><i class="ri-luggage-cart-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">Cart</p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><i class="ri-user-line" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">Profile</p></div>
 					<div class="hover:scale-110 duration-500 ease-in-out"><a href="#about" class="no-underline text-black-50"><i class="ri-info-i" Style="margin-top:3px;font-size:28px;display:inline-block;"></i><p class="no mt-[-10px]">About</a></p></div>				
 				</div>
 				
-				
+				<div class="dv none w-[5%] text-center" popovertarget="menus">
+					<i class="ri-menu-line"></i>
+					
+					<div class="border bg-gray-800 "  popover id="menus">
+			hdjkdn
+		</div>
+				</div>
 			</div>
-			
-			
-			<!-- <div class="grid grid-cols-4 bg-white-00 content-center justify-items-center  h-10" style="border-bottom:1px solid grey"> -->
-				<!-- <button type="button" popovertarget="cat" class="text-center rounded-[5px] cursor-pointer text-[22px]  hover:bg-gray-200 "><i class="ri-stack-line"></i> Category <i class="ri-arrow-down-s-fill "></i></button> -->
-				<!-- <div class="text-center text-[20px] "><i class="ri-caravan-line"></i> Free Delivery</div> -->
-				<!-- <div class="text-center text-[20px]">Exclusive Offers</div> -->
-			<!-- </div> -->
 		</nav>
-		
 		<main>
 			<section>
 				<div class=" h-[50%] w-full mt-6">
@@ -92,7 +134,7 @@
 			<section>
 				<h2  class="text-2xl mt-6 ms-[5%] font-bold font-medium">Your Daily Staples</h2>
 				
-				<div class="mmd border w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center " id="Atta">
+				<div class="mmd w-full  mt-5  grid grid-cols-5 cursor-pointer place-items-center content-center " id="Atta">
 					<div class=" rounded-[10px]  w-[50%]  ease-in-out duration-200 hover:scale-105   ">
 						<div class="">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40120175_9-fortune-chakki-fresh-atta-100-atta-0-maida.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
@@ -101,15 +143,15 @@
 						
 					</div>
 					
-					<div class="rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
-						<div class=" h-30">
+					<div class="rounded-[10px] w6 w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+						<div class="wh6 h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40099239_10-bb-royal-chakki-fresh-wheat-atta-fortified.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
 						<p class="text-[14px] mt-1 ms-1 font-light">bb Royal  <i class="ri-dice-1-line" style="color:#00A03B;margin-left:69px;font-size:18px"></i>  Chakki-Fresh Atta</p>
 						
 					</div>
 					
-					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+					<div class=" rounded-[10px] w6 w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40236231_5-aashirvaad-select-sharbati-atta-100-mp-whole-wheat-rotis-stay-softer-for-longer.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -117,7 +159,7 @@
 						
 					</div>
 					
-					<div class="rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+					<div class="rounded-[10px] w6 w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/124657_11-pillsbury-atta-chakki-fresh.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -125,7 +167,7 @@
 						
 					</div>
 					
-					<div class=" rounded-[10px]  w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
+					<div class=" rounded-[10px] w6 w-[150px] h-[180px] ease-in-out duration-200 hover:scale-105">
 						<div class=" h-30">
 							<img src="https://www.bbassets.com/media/uploads/p/m/40243784_4-vikram-mills-fresh-chakki-atta-for-soft-nutritious-roti.jpg?tr=w-154,q-80" class="w-full h-full rounded-[10px]">
 						</div>
@@ -372,11 +414,11 @@
 			
 				<h2 class="text-2xl mt-20 ms-[5%] font-bold font-medium" >Create order list</h2>
 				
-					<div class="med w-full mt-10  grid grid-cols-4 gap-20  ps-10 pe-10  justify-content-between" id="order">
+					<div class="med w-full mt-10  grid grid-cols-4 gap-[1%] ps-[5%] pe-[5%] place-items-center " id="order">
 						<div class="border rounded-[20px] border-gray-200 shadow-xl/30 shadow-blue-500/80 hover:translate-y-[-10px] duration-200 ease-linear">
 							
 							<!-- <div class="w-[9px] h-[9px] border ms-35 mt-1 border-green-300 rounded-full bg-green-500 inline-block animate-ping rounded-full bg-green-950 "></div> <p class="text-[20px] inline-block text-right ms-[8px]  text-green-800 ">Instok</p>							 -->
-							<div class=" w-full h-[30%] mt-[0px]  rounded-[10px] ">
+							<div class=" w-full h-[150px] mt-[0px]  rounded-[10px] ">
 								<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpA80wfzO-eHqnt_Low4J3A8Ej642KMbWEUFSLFJbHYwTHlCGgz39AVW8&s=10" class="w-full h-full rounded-[10px]">
 							</div>
 							<!-- <div class="inline-block text-[16px] w-36 mt-[0px] ms-2">Fresh Chakki Atta  Pack of 5Kg</div> -->
@@ -822,18 +864,18 @@
 			
 			
 			<section>
-				<div class=" w-[90%] h-[200px] mt-[10%] ms-[5%] mb-2">
-					<h2 class="text-center text-3xl"><span class="text-red-400">Trust</span> & <span class="text-fuchsia-400">Speciality</span></h2>
+				<div class="w5 w-[90%] h-[200px] mt-[150px] ms-[5%] mb-2">
+					<h2 class="me9 text-center text-3xl"><span class="text-red-400">Trust</span> & <span class="text-fuchsia-400">Speciality</span></h2>
 					<div class="grid grid-cols-3 mt-8 content-center justify-content-evenly">
 						<div class=" text-center">
-							<i class="ri-truck-line text-[56px] text-fuchsia-400"></i>	
-							<p class="text-[22px] text-gray-800">Free Delivery wtih in 24 hours</p>
+							<i class="mie ri-truck-line text-[56px] text-fuchsia-400"></i>	
+							<p class="mii text-[22px] text-gray-800">Free Delivery wtih in 24 hours</p>
 						</div><div class=" text-[26px] text-center">
-							<i class="ri-exchange-line text-[56px] text-fuchsia-400"></i>
-							<p class="text-[22px] text-gray-800">Return Products Policy </p>	
+							<i class="mie ri-exchange-line text-[56px] text-fuchsia-400"></i>
+							<p class="mii text-[22px] text-gray-800">Return Products Policy </p>	
 						</div><div class=" text-[26px] text-center">
-							<i class="ri-hand-heart-line text-[56px] text-fuchsia-400"></i>	
-							<p class="text-[22px] text-gray-800">Trusted By 10 Million </p>
+							<i class="mie ri-hand-heart-line text-[56px] text-fuchsia-400"></i>	
+							<p class="mii text-[22px] text-gray-800">Trusted By 10 Million </p>
 						</div>
 					</div>
 				</div>
@@ -847,64 +889,64 @@
 		</main>
 		
 		
-		<!--<footer id="about">
+		<!-- <footer id="about"> -->
 		
-				<div class="w-full bg-slate-950 text-gray-50 mt-10   grid grid-cols-5 place-content-evenly">
-					<div class="  ">
-						<p class="text-[23px] mt-3 text-center font-bold"><i class="ri-store-line"></i> Open Mart</p>
-						<a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-5" ><i class="ri-store-fill"></i> Explor Products</button></a>
-						<a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-2" ><i class="ri-map-pin-line"></i> Vist Shop</button></a>
-					</div>
+				<!-- <div class="w-full bg-slate-950 text-gray-50 mt-10   grid grid-cols-5 place-content-evenly"> -->
+					<!-- <div class="  "> -->
+						<!-- <p class="text-[23px] mt-3 text-center font-bold"><i class="ri-store-line"></i> Open Mart</p> -->
+						<!-- <a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-5" ><i class="ri-store-fill"></i> Explor Products</button></a> -->
+						<!-- <a  class="text-decoration-none" href="#web"><button class="border rounded-[5px] border-gray-300 text-[16px] p-2 ms-15 mt-5 rounded-3 text-center mt-2" ><i class="ri-map-pin-line"></i> Vist Shop</button></a> -->
+					<!-- </div> -->
 					
-					<div class="  text-[16px] " >
-						<list>
-							<ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Explore</b> </ul>
-							<ul class="ms-3 mt-3 fs-5 ">Kitchen Foodgrains </ul>
-							<ul class="ms-3 fs-5 ">Bakery & Dairy </ul>
-							<ul class="ms-3 fs-5 ">Snacks & Drinks </ul>
-							<ul class="ms-3 fs-5 ">Beauty & Hygiene </ul>
+					<!-- <div class="  text-[16px] " > -->
+						<!-- <list> -->
+							<!-- <ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Explore</b> </ul> -->
+							<!-- <ul class="ms-3 mt-3 fs-5 ">Kitchen Foodgrains </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Bakery & Dairy </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Snacks & Drinks </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Beauty & Hygiene </ul> -->
 							
-						</list>
-					</div>
+						<!-- </list> -->
+					<!-- </div> -->
 					
-					<div class="  text-[16px]" >
-						<list>
-							<ul class="ms-3 fs-5 mt-4 text-[22px]"><b>Open Mart </b> </ul>
-							<ul class="ms-3 fs-5 mt-3">Dashboard </ul>
-							<ul class="ms-3 fs-5 ">Community Service </ul>
-							<ul class="ms-3 fs-5 ">Order Products </ul>
-							<ul class="ms-3 fs-5 ">Install app</ul>
+					<!-- <div class="  text-[16px]" > -->
+						<!-- <list> -->
+							<!-- <ul class="ms-3 fs-5 mt-4 text-[22px]"><b>Open Mart </b> </ul> -->
+							<!-- <ul class="ms-3 fs-5 mt-3">Dashboard </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Community Service </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Order Products </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Install app</ul> -->
 							
-						</list>
-					</div>
+						<!-- </list> -->
+					<!-- </div> -->
 					
-					<div class=" text-[16px] " >
-						<list>
-							<ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Brands</b> </ul>
-							<ul class="ms-3 fs-5 mt-3">Amul </ul>
-							<ul class="ms-3 fs-5 ">Bikaner </ul>
-							<ul class="ms-3 fs-5 ">Haldiram's </ul>
-							<ul class="ms-3 fs-5 ">Fortune  </ul>
-							<ul class="ms-3 fs-5 ">Britannia  </ul>
-							<ul class="ms-3 fs-5 ">Fortune  </ul>
-						</list>
-					</div>
-					<div class=" text-[16px] " >
-						<list>
-							<ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Help & information</b> </ul>
-							<ul class="ms-3 fs-5 mt-3">About & FAQ </ul>
-							<ul class="ms-3 fs-5 ">Share feedback </ul>
-							<ul class="ms-3 fs-5 ">Privacy & terms </ul>
-							<ul class="ms-3 fs-5 ">Not Copyright  </ul>
-						</list>
-					</div>
+					<!-- <div class=" text-[16px] " > -->
+						<!-- <list> -->
+							<!-- <ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Brands</b> </ul> -->
+							<!-- <ul class="ms-3 fs-5 mt-3">Amul </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Bikaner </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Haldiram's </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Fortune  </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Britannia  </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Fortune  </ul> -->
+						<!-- </list> -->
+					<!-- </div> -->
+					<!-- <div class=" text-[16px] " > -->
+						<!-- <list> -->
+							<!-- <ul class="ms-3 fs-5 mt-4 text-[23px]"><b>Help & information</b> </ul> -->
+							<!-- <ul class="ms-3 fs-5 mt-3">About & FAQ </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Share feedback </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Privacy & terms </ul> -->
+							<!-- <ul class="ms-3 fs-5 ">Not Copyright  </ul> -->
+						<!-- </list> -->
+					<!-- </div> -->
 					
 
-				</div>
+				<!-- </div> -->
 				
-				<div class="w-full bg-gray-300 mt-0 mb-0 bg-slate-950 text-gray-50">
-					<p class="text-[18px] pt-8 text-center">Copyright © 2025-2027 Supermarket Grocery Supplies Pvt Ltd</p>
-				</div>
-		</footer>-->
+				<!-- <div class="w-full bg-gray-300 mt-0 mb-0 bg-slate-950 text-gray-50"> -->
+					<!-- <p class="text-[18px] pt-8 text-center">Copyright © 2025-2027 Supermarket Grocery Supplies Pvt Ltd</p> -->
+				<!-- </div> -->
+		<!-- </footer> -->
 	</body>
 </html>	
